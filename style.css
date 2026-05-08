@@ -1,0 +1,52 @@
+:root {
+    --bg-color: rgb(21, 21, 22);
+    --header-color: rgb(29, 29, 32);
+    --font-color: rgb(238, 236, 249);
+    --word-color: rgb(111, 71, 241);
+}
+
+img {
+    height: 30px;
+    padding-right: 200px;
+}
+
+body {
+    font-family: "Nunito Sans", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--font-color);
+    min-height: 100vh;
+}
+
+.header {
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    height: 80px;
+    width: 100%;
+    background-color: var(--header-color);
+    padding: 0 70px;
+}
+
+
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.choose-menu{
+    display: flex;
+}
+
+span{
+    color: var(--word-color);
+}
