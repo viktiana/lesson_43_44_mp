@@ -23,6 +23,11 @@
     height: 200px;
 }
 
+.card-img{
+    width: 200px;
+    height: 200px;
+}
+
 
 body {
     font-family: "Nunito Sans", sans-serif;
